@@ -3,7 +3,7 @@ Contributors: ta-gravure
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPLv2 or later
 
 Tous les outils de ta-gravure.art réunis en une seule extension modulaire, avec mises à jour automatiques depuis GitHub.
@@ -15,6 +15,7 @@ Modules (chacun s'active séparément et a ses propres réglages, menu « Ta-gra
 * Charte graphique – couleurs et styles de la page d'accueil sur tout le site.
 * Formulaire de contact – code court [tg_contact], « Demandes clients » avec statuts et notes.
 * E-mails et factures – e-mails WooCommerce et factures PDF aux couleurs du site.
+* Paiement – TWINT au numéro de la boutique ; pas de paiement à la livraison pour les commandes envoyées.
 * Personnalisation à graver – champs de personnalisation par produit (onglet « Personnalisation »).
 * Prix dégressifs – paliers par produit ou catégorie, code court [prix_degressifs].
 * Partage social & SEO – Open Graph, Twitter/X, robots.txt et plan du site.
@@ -31,6 +32,10 @@ L'extension vérifie GitHub toutes les 6 heures et installe seule chaque nouvell
 (réglage : Ta-gravure › Mises à jour).
 
 == Changelog ==
+
+= 1.1.0 =
+* Module Paiement (TWINT, paiement à la livraison retiré pour les envois).
+* Délais de gravure et d'acheminement augmentés d'un jour.
 
 = 1.0.1 =
 * Mises à jour détectées même quand wordpress.org ne répond pas.

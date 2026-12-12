@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       Ta-gravure outils
  * Plugin URI:        https://github.com/logiprof/Ta-gravure.outils
- * Description:       Tous les outils de ta-gravure.art réunis en une seule extension modulaire : charte graphique, formulaire de contact, e-mails et factures, personnalisation à graver, prix dégressifs, partage social & SEO. Chaque module s'active séparément et a ses propres réglages (menu « Ta-gravure »). Mises à jour automatiques depuis GitHub.
- * Version:           1.0.1
+ * Description:       Tous les outils de ta-gravure.art réunis en une seule extension modulaire : charte graphique, formulaire de contact, e-mails et factures, paiement TWINT, personnalisation à graver, prix dégressifs, partage social & SEO. Chaque module s'active séparément et a ses propres réglages (menu « Ta-gravure »). Mises à jour automatiques depuis GitHub.
+ * Version:           1.1.0
  * Author:            ta-gravure.art
  * Author URI:        https://ta-gravure.art
  * Requires at least: 6.0
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TGO_VERSION', '1.0.1' );
+define( 'TGO_VERSION', '1.1.0' );
 define( 'TGO_FILE', __FILE__ );
 define( 'TGO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'TGO_URL', plugin_dir_url( __FILE__ ) );
@@ -31,6 +31,7 @@ require_once TGO_DIR . 'includes/modules.php';
 require_once TGO_DIR . 'includes/class-tgo-core.php';
 require_once TGO_DIR . 'includes/class-tgo-admin.php';
 require_once TGO_DIR . 'includes/class-tgo-updater.php';
+require_once TGO_DIR . 'includes/migrations.php';
 
 /** Valeur d'un réglage de module (avec sa valeur par défaut du registre). */
 function tgo_reglage( $module, $cle ) {

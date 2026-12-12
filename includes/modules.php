@@ -53,6 +53,19 @@ function tgo_modules_registre() {
 				array( 'cle' => 'prefixe_sujet', 'type' => 'texte', 'label' => 'Préfixe de l\'objet « Nouvelle commande »', 'defaut' => '[ta-gravure]', 'aide' => 'Placé au début de l\'objet de l\'e-mail reçu par la boutique.' ),
 			),
 		),
+		'paiement'         => array(
+			'nom'         => 'Paiement',
+			'description' => 'Moyen de paiement TWINT au numéro de la boutique (page de paiement classique et en blocs, page de remerciement, e-mail de confirmation). Le « Paiement à la livraison » n\'est plus proposé quand la commande est envoyée : seulement carte de crédit ou TWINT.',
+			'version'     => '1.0.0',
+			'woocommerce' => true,
+			'ancien'      => '',
+			'sentinelle'  => '',
+			'reglages'    => array(
+				array( 'cle' => 'twint_numero', 'type' => 'texte', 'label' => 'Numéro TWINT', 'defaut' => '079 639 54 57', 'aide' => 'Numéro auquel les clients envoient leur paiement TWINT. Il remplace {numero} dans les textes du moyen de paiement.' ),
+				array( 'cle' => 'cod_retrait', 'type' => 'case', 'label' => 'Paiement à la livraison seulement pour un retrait', 'defaut' => 1, 'aide' => 'Retire « Paiement à la livraison » des commandes envoyées. Il reste possible pour un retrait à l\'atelier, si ce mode de livraison existe.' ),
+			),
+			'note'        => 'Titre et textes du paiement TWINT : WooCommerce › Réglages › Paiements › TWINT (ta-gravure). Une commande payée par TWINT reste « En attente » : passez-la « En cours » quand vous avez reçu l\'argent.',
+		),
 		'prenom-a-graver'  => array(
 			'nom'         => 'Personnalisation à graver',
 			'description' => 'Champs de personnalisation (prénoms, dates, textes, choix) sur les fiches produits choisies. Les données suivent dans le panier, la commande, l\'administration, les e-mails et les factures.',
